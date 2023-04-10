@@ -11,8 +11,10 @@ You will receive a JSON response on success or failure. But you can verify using
 }
 ```
 
-```JSON
 Or on failure
+
+```JSON
+
 
 {
 	"success": false,
