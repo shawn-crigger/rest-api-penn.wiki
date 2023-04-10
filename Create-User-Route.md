@@ -18,3 +18,12 @@ And you will receive a success or a failure message if an invalid parameter is s
 	"message": "Successfully added new user Mittens The Wonderdog with 0 points."
 }
 ```
+
+on failure, you will receive the following JSON response
+
+```
+{
+	"success": false,
+	"error": "User already exists."
+}
+```
